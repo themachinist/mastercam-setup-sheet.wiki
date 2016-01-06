@@ -27,4 +27,4 @@ Find tips for customizing the sheet in this section.
 3. Click the ellipsis button [...]
 4. Select a new file using the dialog
 
-![Change the logo](http://i.imgur.com/Z3azPht.gifv)
+![Change the logo](http://i.imgur.com/Z3azPht.gif)
