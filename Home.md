@@ -3,8 +3,7 @@
 ## Installation
 
 Here is a short tutorial on installation and usage:
- 
-Written instructions:
+
 1. click the download ZIP button the github page
 2. extract zip to %wherever_you_keep_your%\shared mcamx9\common\reports
 3. Go to Settings > Configuration > Toolpaths
